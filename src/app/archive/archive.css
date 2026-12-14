@@ -1,0 +1,32 @@
+h2 {
+  margin-bottom: 16px;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border: 1px solid #222;
+  background-color: rgba(255, 255, 255, 0.85);
+  gap: 16px;
+}
+
+.task .title {
+  flex: 1;
+  font-size: 16px;
+}
+
+.task .deadline span {
+  background-color: #ffa500;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}

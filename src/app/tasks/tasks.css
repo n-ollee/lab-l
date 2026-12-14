@@ -1,0 +1,75 @@
+.new-task {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 500;
+}
+
+.form-group input[type="text"] {
+  width: 280px;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border: 1px solid #222;
+  background-color: rgba(255, 255, 255, 0.85);
+  gap: 16px;
+}
+
+.task .title {
+  flex: 1;
+  font-size: 16px;
+}
+
+.task .deadline span {
+  background-color: #ffa500;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.task .actions input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.task.completed {
+  border-color: #999;
+  color: #888;
+}
+
+.task.completed .title {
+  text-decoration: line-through;
+}
+
+.task.completed .deadline span {
+  background-color: #ffd685;
+  color: #777;
+  text-decoration: line-through;
+}
+
+.archive-actions {
+  margin-top: 18px;
+}

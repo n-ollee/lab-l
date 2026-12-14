@@ -1,0 +1,7 @@
+###
+@baseUrl = http://localhost:54716/todos
+
+### 1. GET
+GET {{baseUrl}}/
+Accept: application/json
+
